@@ -1,0 +1,281 @@
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-italic.woff2) format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(fonts/dm-sans-normal.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+
+:root {
+  --paper: #fcf9f1;
+  --ink: #1c211f;
+  --blue: #2a49e8;
+  --rule: #cecbbf;
+  --serif: Newsreader, Georgia, serif;
+  --mono: ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace;
+  color-scheme: only light;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+* { box-sizing: border-box }
+body { margin: auto; width: min(1120px, 87vw); font: 16px/1.55 DM, sans-serif }
+::selection { color: #14171a; background: #ffcd8b }
+a, button { color: inherit; text-decoration: none; cursor: pointer }
+a, button, .card, .postcard { transition: color .18s, transform .2s, background .18s, box-shadow .2s }
+button { font: inherit; border: 0; padding: 0; background: none }
+a:hover { color: var(--blue) }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px }
+svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0 }
+.symbols { position: absolute; width: 0; height: 0 }
+.skip { position: fixed; top: -100px; background: var(--paper); padding: 8px; z-index: 1 }
+.skip:focus { top: 10px }
+main:focus { outline: none }
+h1,h2,h3,p { margin: 0 }
+header, nav, .brand, .contact, .links, .links a, footer a, h2 { display: flex; align-items: center }
+header { min-height: 104px; border-bottom: 4px double var(--ink); gap: clamp(28px, 4.7vw, 68px); font-weight: 580 }
+.brand { gap: 12px; margin-right: auto; font: 610 28px/1.05 var(--serif); letter-spacing: -.045em; padding-top: 5px }
+.brand img { margin-top: -6px; transition: transform .35s }
+.brand:hover img { transform: rotate(13deg) }
+nav { gap: clamp(20px, 3.1vw, 44px) }
+nav a { position: relative; padding: 10px 0 }
+nav sup { font: italic 550 14px/1 var(--serif); color: var(--blue); margin-right: 5px }
+nav a::after { content: ''; position: absolute; inset: auto 0 6px; height: 2px; background: #ff622d; transform: scaleX(0) rotate(-2deg); transform-origin: left; transition: transform .2s }
+nav a:is(:hover, :focus-visible)::after { transform: scaleX(1) rotate(-2deg) }
+.contact { border-radius: 10px; background: var(--blue); color: white; border: 1.5px solid var(--ink); box-shadow: 3px 3px var(--ink); padding: 10px 17px; gap: 12px; font-size: 15px; margin-right: 3px }
+.contact svg { width: 23px; height: 23px; transition: transform .2s }
+.contact:hover { transform: translate(-2px, -2px); color: white; box-shadow: 5px 5px var(--ink) }
+.contact:hover svg { transform: translate(2px,-2px) }
+.contact:active { transform: translate(3px,3px); box-shadow: none }
+.hero { display: grid; grid-template-columns: 56% 44%; align-items: center; padding: clamp(52px, 5vw, 70px) 0 clamp(46px, 4.5vw, 62px) }
+h1 { font: 500 min(6.72vw, 87px)/.99 var(--serif); letter-spacing: -.057em }
+em { font-weight: 470; color: var(--blue) }
+h1 span { position: relative; display: inline-block }
+h1 svg { position: absolute; width: 110%; height: .2em; bottom: -.07em; left: 1%; transform: rotate(-2deg) }
+.hero p { font-size: clamp(17px, 1.45vw, 19px); line-height: 1.56; max-width: 29.5em; letter-spacing: -.015em; margin: 24px 24px 22px 0; color: #373c39; text-wrap: pretty }
+strong { font-weight: 680 }
+.links { gap: 26px; flex-wrap: wrap; font-size: 15px; font-weight: 620 }
+.links a { gap: 8px; min-height: 32px }
+.links svg { width: 19px; height: 19px }
+.fail b { display: inline-block; font-weight: inherit }
+.stage { position: relative; width: 101%; transform: translate(1%, -1%) }
+.art { display: block; width: 100%; height: auto }
+.stage canvas { position: absolute; pointer-events: none }
+.controls { position: absolute; left: 50%; top: 100%; display: flex; gap: 8px; transform: translate(-50%, 2px) }
+.controls[hidden] { display: none }
+.controls button { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 14px 0 11px; border: 1.3px solid var(--ink); border-radius: 18px; background: #fffdf7; font-size: 14px; font-weight: 620 }
+.controls button:hover { box-shadow: 2px 3px var(--ink); transform: translate(-1px, -2px) }
+.controls svg { width: 19px; height: 19px }
+#break { min-width: 142px }
+#break[aria-disabled="true"] { background: #ffe6d4; box-shadow: none; transform: none; cursor: default }
+#break.fixed { background: #d3f0c6 }
+#motion { width: 36px; padding: 0 }
+#motion .play, .still #motion .pause { display: none }
+.still #motion .play { display: block }
+.still #break { visibility: hidden }
+.cord { position: absolute; pointer-events: none; z-index: -1 }
+.cord canvas { position: absolute; left: 0; display: block }
+.sky { position: absolute; pointer-events: none }
+/* Pieces below the fold rise once. Nothing is promoted to its own layer while it waits. */
+.wait { opacity: 0; transform: translateY(46px) rotate(var(--lean, 0deg)) }
+.arrive { transition: opacity .5s ease-out, transform .85s cubic-bezier(.2, 1.25, .35, 1) !important; transition-delay: var(--delay, 0s) !important }
+section { border-top: 1px solid var(--ink); padding: 43px 0 78px }
+h2 { font: 520 45px/1.1 var(--serif); gap: 16px; letter-spacing: -.046em; margin-bottom: 28px }
+h2 span { color: var(--blue); letter-spacing: -.04em; font: italic 480 24px var(--serif); align-self: flex-start; margin-top: 1px }
+.projects, .work { display: grid; gap: 20px; grid-template-columns: repeat(2, 1fr) }
+.card { display: flex; position: relative; flex-direction: column; align-items: flex-start; text-align: left; padding: 24px 26px 26px; border: 1.3px solid var(--ink); border-radius: 16px }
+.assistant { background: #e2e8ff }
+.vehicle { background: #ffe6d4 }
+.retail { background: #e7f2db }
+.cms { background: #fff0bf }
+.projects { grid-template-columns: repeat(3, 1fr) }
+.projects .card { background: #fffdf7 }
+.projects .meta { gap: 7px; letter-spacing: .015em; flex-wrap: wrap }
+.role { font-size: 14px; font-weight: 620; line-height: 1.4; margin-bottom: 3px; color: var(--blue) }
+.work .role { color: inherit }
+.card .links { gap: 4px 14px; position: relative; z-index: 1; padding-top: 14px; color: var(--blue) }
+.links + .meta { margin-top: 14px }
+.projects .card .links { margin-top: auto; padding-top: 0 }
+.projects .card .links { flex-direction: column; align-items: flex-start; gap: 0 }
+.repo { white-space: nowrap }
+.stars, .npm { white-space: nowrap; padding: 1px 8px 2px; border: 1.3px solid; border-radius: 12px; font-size: 13px; line-height: 1.35 }
+.findings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 22px 0 4px; padding: 16px 0; border-block: 1px solid var(--ink) }
+.findings dt { font: 570 25px/1.1 var(--serif); letter-spacing: -.04em; color: var(--blue); white-space: nowrap }
+.findings dd { margin: 6px 0 0; font-size: 14px; line-height: 1.4 }
+.sketch { width: 63px; height: 57px; stroke-width: 2.4; margin: 0 0 24px -4px }
+.arrow { position: absolute; right: 24px; top: 26px; width: 26px; height: 26px; stroke-width: 1.7; transition: transform .2s }
+.title a:hover { color: inherit }
+:is(.title, .address) a:focus-visible { outline: none }
+:is(.title, .address) a::after { content: ''; position: absolute; inset: 0; border-radius: 15px }
+:is(.title, .address) a:focus-visible::after { outline: 3px solid var(--blue); outline-offset: 5px }
+:is(.card, .postcard):is(:hover, :has(a:focus-visible)) { transform: translate(-2px, -4px); box-shadow: 4px 5px var(--ink) }
+.card:hover .arrow { transform: translateX(4px) }
+.title { font: 570 clamp(26px, 2.45vw, 32px)/1.1 var(--serif); letter-spacing: -.04em; text-wrap: balance }
+.desc { margin: 7px 0 26px; font-size: 16px; letter-spacing: -.012em; line-height: 1.5; text-wrap: pretty }
+.desc a, .walkthrough a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px }
+.meta { font: 500 12px/1.5 var(--mono); display: flex; align-items: center; gap: 9px; margin-top: auto; text-transform: uppercase; letter-spacing: .045em }
+i { background: currentColor; width: 3px; height: 3px; border-radius: 50% }
+.about-intro { max-width: 62ch; margin: -8px 0 28px; font-size: 17px; line-height: 1.55; color: #373c39; text-wrap: pretty }
+.about { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 44px }
+.about h3 { font: 570 26px/1.2 var(--serif); letter-spacing: -.035em; padding-bottom: 12px; border-bottom: 1px solid var(--ink) }
+.about h3 { display: flex; justify-content: space-between; align-items: flex-end; min-height: 75px }
+.stand { width: auto; height: 62px; margin: -8px 4px -13px 0; stroke-width: 2.4; overflow: visible }
+.greeting { margin-bottom: -4px }
+.greeting text { font: 600 21px var(--serif); letter-spacing: -.02em; fill: var(--ink); stroke: none }
+.about li.speaking > span { color: var(--blue) }
+.about ul { list-style: none; margin: 0; padding: 0 }
+.about li { padding: 11px 0; border-bottom: 1px solid var(--rule); font-weight: 580; line-height: 1.4 }
+.about li:last-child { border: 0 }
+small { display: block; font-size: 14px; font-weight: 400; color: #555b57 }
+footer { padding-bottom: 22px }
+.postcard { position: relative; display: grid; grid-template-columns: 1fr 38%; align-items: center; gap: 20px; background: #e2e8ff; border: 1.5px solid var(--ink); border-radius: 20px; padding: clamp(36px, 4.4vw, 60px) }
+.postcard h2 { display: block; font-size: clamp(52px, 5.3vw, 76px); line-height: 1; margin-bottom: 10px }
+.flight { width: 100%; height: auto; overflow: visible; pointer-events: none }
+.address, .signoff { display: flex; align-items: center; gap: 12px }
+.address { margin-top: 24px }
+.address a { font-size: clamp(20px, 1.8vw, 25px); letter-spacing: -.03em; border-bottom: 2px solid; line-height: 1.25 }
+.address a::after { border-radius: 19px }
+.address a svg { width: .9em; height: .9em; transition: transform .2s }
+.address a:is(:hover, :focus-visible) svg { transform: translate(3px, -3px) }
+#copy-email { z-index: 1; display: grid; place-items: center; width: 40px; height: 40px; background: var(--paper); border: 1px solid; border-radius: 50% }
+#copy-email:hover { color: white; background: var(--blue) }
+#copy-status { position: absolute; margin-top: 3px; font-size: 13px; font-weight: 580; pointer-events: none }
+.signoff { justify-content: space-between; flex-wrap: wrap; gap: 12px 18px; margin-top: 44px; padding: 22px 0 8px; border-top: 4px double var(--ink); font-size: 15px }
+footer a { font-weight: 560; gap: 8px }
+.signoff > a { display: flex; align-items: center; min-height: 36px }
+.signoff > a svg { transform: rotate(-90deg) }
+html:has(dialog[open]) { overflow: hidden }
+dialog { color: inherit; background: var(--paper); width: min(580px, 92vw); max-height: 89dvh; --pad: clamp(24px, 4vw, 42px); padding: var(--pad); border: 1.5px solid var(--ink); border-radius: 18px; box-shadow: 5px 6px var(--ink) }
+dialog::backdrop { background: #16192487 }
+/* The close button stays in reach while a long project scrolls. */
+dialog form { position: sticky; top: 0; height: 0; z-index: 1 }
+dialog form button { display: grid; place-items: center; position: absolute; top: calc(18px - var(--pad)); right: calc(18px - var(--pad)); width: 40px; height: 40px; background: var(--paper); border: 1px solid; border-radius: 50% }
+dialog form button:hover { color: var(--blue) }
+dialog form svg { transform: rotate(45deg); width: 23px; height: 23px }
+dialog h2 { font-size: clamp(30px, 7vw, 44px); margin: 0 38px 6px 0; text-wrap: balance }
+dialog p { margin: 18px 0 0; font-size: 16px }
+dialog .links { margin-top: 24px; color: var(--blue) }
+.demo { margin: 16px 0 20px; border: 1.5px solid; border-radius: 14px; background: #fffdf7; overflow: hidden }
+.scene {
+  display: block; width: 100%; height: auto; stroke-width: 2.4;
+  background: radial-gradient(#1c211f1a 1px, transparent 1px) 0 0 / 13px 13px var(--tint, #e2e8ff);
+}
+.scene text { stroke: none; font: 650 21px DM, sans-serif; letter-spacing: -.025em }
+.scene text:not([fill]) { fill: var(--ink) }
+.scene .headline { font: 600 32px var(--serif); letter-spacing: -.04em }
+.scene .terminal text { font: 600 21px var(--mono); letter-spacing: 0 }
+.scene [data-cue] { transform-box: fill-box; transform-origin: center }
+.scene [pathLength] { stroke-dasharray: 1 }
+.scene [data-cue^="wipe"], .scene [data-cue^="score"], .scene [data-cue^="tools"] { transform-origin: left center }
+.demo figcaption { display: flex; align-items: center; gap: 14px; padding: 0 5px 0 14px; border-top: 1px solid; font: 550 11px var(--mono); text-transform: uppercase; letter-spacing: .035em }
+.track { height: 4px; background: #dedbd0; flex: 1; border-radius: 4px; overflow: hidden }
+.track div { height: 100%; background: var(--blue); transform-origin: left }
+.demo button { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; outline-offset: -5px }
+.demo button:hover { color: var(--blue) }
+.demo button svg { width: 19px; height: 19px }
+.demo button path { display: none }
+.demo [data-action="pause"] .pause, .demo [data-action="play"] .play, .demo [data-action="replay"] .replay { display: block }
+/* The (+) under a section, and the list it opens */
+.more { margin-top: 26px }
+.more summary { display: flex; align-items: center; gap: 12px; width: fit-content; margin: auto; padding: 4px; font-weight: 620; cursor: pointer; list-style: none; border-radius: 26px }
+.more summary::-webkit-details-marker { display: none }
+.plus { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid var(--ink); border-radius: 50%; color: white; background: var(--blue); box-shadow: 2px 3px var(--ink); transition: transform .2s, box-shadow .2s, background .2s }
+.plus svg { width: 21px; height: 21px; transition: transform .25s }
+.more summary:hover .plus { transform: translate(-1px, -2px); box-shadow: 3px 5px var(--ink) }
+.more[open] .plus { color: var(--ink); background: #fffdf7 }
+.more[open] .plus svg { transform: rotate(45deg) }
+.count { font: italic 550 18px/1 var(--serif); color: var(--blue) }
+.shelf { margin-top: 22px; padding: 8px 30px 24px; background: #fffdf7; border: 1.3px solid var(--ink); border-radius: 16px }
+.shelf ul { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 48px; list-style: none; margin: 0; padding: 0 }
+.shelf li { display: flex; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--rule) }
+.shelf li > div { display: flex; flex-direction: column; flex: 1 }
+.doodle { width: 50px; height: 50px; stroke-width: 2.3 }
+.shelf h3 { font: 570 24px/1.15 var(--serif); letter-spacing: -.035em }
+.shelf h3 a { color: var(--blue); display: inline-block; padding: 7px 10px 7px 0; margin: -7px 0 }
+.shelf h3 svg { width: .72em; height: .72em }
+.shelf li p { margin: 5px 0 12px; font-size: 15px; line-height: 1.45; text-wrap: pretty }
+.shelf .walkthrough { margin-top: 20px; font-size: 15px }
+@media(prefers-reduced-motion: no-preference) { html:not(.still) .more[open] .shelf { animation: unfold .35s ease-out } }
+@keyframes unfold { from { opacity: 0; transform: translateY(-12px) } }
+@media(min-width: 761px) and (max-width: 1060px) {
+  .about h3 { font-size: 23px }
+  .projects .meta { gap: 5px; letter-spacing: 0 }
+  .projects .card { padding-inline: 16px }
+  .projects .repo { gap: 6px; font-size: 14px }
+  .repo svg:last-child { display: none }
+  .projects .repo { flex-wrap: wrap }
+}
+@media(max-width: 950px) {
+  .about { column-gap: 24px }
+  body { width: 90vw }
+  .brand { font-size: 22px; gap: 7px }
+  .brand img { width: 46px; height: 46px }
+  header { gap: 21px; font-size: 14px }
+  .contact { padding: 8px 12px; gap: 6px; font-size: 14px }
+  nav { gap: 16px }
+  .card { padding: 20px }
+  .projects, .work { gap: 14px }
+  .meta { gap: 6px; flex-wrap: wrap }
+  .hero p { font-size: 16px }
+  .stage { width: 100% }
+  .stand { height: 52px; margin-bottom: -12px }
+  .greeting { margin-bottom: -4px }
+}
+@media(max-width: 760px) {
+  body { width: min(89vw, 570px) }
+  header { flex-wrap: wrap; min-height: unset; padding: 20px 0 2px; gap: 10px 0 }
+  .brand { font-size: clamp(17px, 5.15vw, 25px); gap: 6px }
+  .brand img { width: 2.1em; height: 2.1em }
+  nav { order: 3; width: 100%; justify-content: space-between; gap: 10px }
+  nav sup { font-size: 12px }
+  .contact { font-size: 13px; padding: 7px 10px; gap: 6px }
+  .contact svg { width: 18px; height: 18px }
+  .hero { display: flex; flex-direction: column; padding: 42px 0 28px; align-items: start }
+  h1 { font-size: min(11.45vw, 73px); line-height: 1.035 }
+  .hero p { font-size: 17px; margin: 18px 0; max-width: none }
+  .links { gap: 22px; font-size: 14px }
+  .links a { gap: 6px }
+  .pdf { display: none }
+  .demo { margin-inline: -12px }
+  .stage { width: min(83%, 350px); align-self: center; margin: 18px 0 40px; transform: none }
+  section { padding: 33px 0 48px }
+  h2 { font-size: 36px; gap: 12px; margin-bottom: 22px }
+  h2 span { font-size: 20px }
+  .projects, .work { grid-template-columns: 1fr; gap: 18px }
+  .title { font-size: 30px }
+  .card { padding: 22px 24px }
+  .sketch { margin-bottom: 18px }
+  .desc { margin-bottom: 19px }
+  .about { grid-template-columns: 1fr }
+  .shelf { padding: 4px 22px 22px }
+  .shelf ul { grid-template-columns: 1fr }
+  .findings { grid-template-columns: 1fr; gap: 14px }
+  .postcard { display: block; padding: 34px 22px 42px }
+  .postcard h2 { font-size: clamp(35px, 10.1vw, 52px); margin-bottom: 18px }
+  .flight { position: absolute; width: 25%; max-width: 115px; right: 12px; top: 21px }
+  .address { margin-top: 16px; gap: 9px }
+  .address a { font-size: clamp(17px, 5.1vw, 21px) }
+  .signoff { margin-top: 32px; font-size: 14px }
+  .signoff .links { gap: 12px }
+}
+@media(max-width: 380px) {
+  .projects .repo { flex-wrap: wrap }
+  .contact { padding: 7px 9px; font-size: 12px }
+  .links { gap: 15px }
+  .title { font-size: 26px }
+  .projects .meta { letter-spacing: 0 }
+  .signoff, .signoff .links { font-size: 12px; gap: 9px }
+  .signoff a { gap: 4px }
+  .signoff .links svg { width: 16px; height: 16px }
+  dialog h2 { font-size: 26px }
+}
+@media(max-width: 349px) {
+  .hero .links { gap: 9px; font-size: 13px }
+  .contact svg { display: none }
+}
+@media(prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  * { transition: none !important }
+}
+/* After a tap, browsers can leave :hover and the focus ring on. Both return with a mouse or keyboard. */
+.touch :is(.card, .postcard):is(:hover, :has(a:focus-visible)) { transform: none; box-shadow: none }
+.touch :focus-visible, .touch :is(.title, .address) a:focus-visible::after { outline: none }

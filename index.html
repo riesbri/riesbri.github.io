@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Ricardo Esteve Brines, AI engineer in Spain. I build AI assistants and agents, make sure they hold up in real use, and create open-source tools for coding agents.">
+  <title>Ricardo Esteve Brines · AI Engineer</title>
+  <!-- Preview links must be absolute: change the address here if the site is not at riesbri.github.io -->
+  <link rel="canonical" href="https://riesbri.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ricardo Esteve Brines">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://riesbri.github.io/">
+  <meta property="og:title" content="Ricardo Esteve Brines · AI Engineer">
+  <meta property="og:description" content="I build AI systems and figure out where they fail.">
+  <meta property="og:image" content="https://riesbri.github.io/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="I build AI systems and figure out where they fail. A cheerful vintage computer waving from a stack of books.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ricardo Esteve Brines · AI Engineer">
+  <meta name="twitter:description" content="I build AI systems and figure out where they fail.">
+  <meta name="twitter:image" content="https://riesbri.github.io/preview.png">
+  <meta name="twitter:image:alt" content="I build AI systems and figure out where they fail. A cheerful vintage computer waving from a stack of books.">
+  <meta name="theme-color" content="#fcf9f1">
+  <!-- The site is light only: these ask browsers and extensions not to darken it -->
+  <meta name="color-scheme" content="only light">
+  <meta name="darkreader-lock">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="page.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ricardo Esteve Brines",
+    "url": "https://riesbri.github.io/",
+    "image": "https://riesbri.github.io/preview.png",
+    "jobTitle": "AI Engineer",
+    "email": "riesbri@gmail.com",
+    "worksFor": { "@type": "Organization", "name": "Refleqt" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitat Politècnica de València" },
+    "address": { "@type": "PostalAddress", "addressCountry": "ES" },
+    "knowsLanguage": ["es", "en", "ca", "zh"],
+    "sameAs": [
+      "https://github.com/riesbri",
+      "https://www.linkedin.com/in/ricardo-esteve-brines/"
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.1.82-.26.82-.58l-.02-2.23c-3.34.73-4.04-1.42-4.04-1.42-.54-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18.78.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.38.82 1.11.82 2.23l-.01 3.29c0 .32.22.69.83.57A12 12 0 0 0 12 0Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><rect fill="currentColor" stroke="none" width="24" height="24" rx="3"/><g fill="var(--paper, #fff9e9)" stroke="none"><circle cx="5.6" cy="5.6" r="2"/><path d="M4 9h3.3v11H4zm5.5 0h3.2v1.5c2-3.1 7.5-2.5 7.5 2.9V20h-3.4v-6c0-3.5-4-3.1-4 .2V20H9.5Z"/></g></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M6 2.5h8l4 4V21.5H6Z"/><path d="M14 2.5v4h4M9 12h6m-6 4h6"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#top">
+      <img src="mark.svg" width="58" height="58" alt="">
+      <span>Ricardo Esteve Brines</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#experience"><sup aria-hidden="true">01</sup>Work</a>
+      <a href="#projects"><sup aria-hidden="true">02</sup>Projects</a>
+      <a href="#about"><sup aria-hidden="true">03</sup>About</a>
+    </nav>
+    <a class="contact" href="#contact">Say hello <svg viewBox="0 0 28 26" aria-hidden="true"><path d="M2 10 26 2l-7 22-6-8-5 4 1-6Z" fill="#fff9e9" stroke="#1c211f" stroke-width="1.5"/><path d="M9 14 26 2 13 16l-5 4Z" fill="#ff7b37" stroke="#1c211f" stroke-width="1.3"/></svg></a>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <div>
+        <h1 aria-label="I build AI systems and figure out where they fail.">I build AI systems<br>and figure out<br><em>where they <span class="fail"><b>f</b><b>a</b><b>i</b><b>l</b><b>.</b><svg viewBox="0 0 150 20" preserveAspectRatio="none" aria-hidden="true"><path fill="#ff612d" stroke="none" d="M1 14Q57 -5 144 6Q152 7 146 12Q70 5 5 19Z"/></svg></span></em></h1>
+        <p>I’m an AI engineer. In almost four years I’ve built a RAG HR agent from scratch, led quality on the platform behind <strong>Toyota’s</strong> European websites and automated testing for <strong>PUMA</strong> across many international markets. I also create open-source tools for coding agents.</p>
+        <div class="links">
+          <a href="https://github.com/riesbri" rel="me"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/ricardo-esteve-brines/" rel="me"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <a href="mailto:riesbri@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Email</a>
+          <a href="Ricardo-Esteve-Brines-CV.pdf" download type="application/pdf"><svg aria-hidden="true"><use href="#doc"/></svg>CV<span class="pdf"> (PDF)</span></a>
+        </div>
+      </div>
+      <div class="stage">
+        <img class="art" src="desk.svg" width="510" height="430" alt="A cheerful vintage computer waving from a stack of books beside a coffee mug.">
+        <div class="controls" hidden>
+          <button id="break" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9q0-4 4-4t4 4v6q0 5-4 5t-4-5Zm0 0h8m-4 0v11M8 12H3m5 4-4 3m4-9L4 6m12 6h5m-5 4 4 3m-4-9 4-4"/></svg><span>Break it</span></button>
+          <button id="motion" type="button" aria-label="Pause page animations" title="Pause page animations"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14m8-14v14" stroke-width="3.500"/><path class="play" d="M7 4v16l12-8Z" fill="currentColor"/></svg></button>
+        </div>
+        <template id="rig"><svg class="art" id="desk" viewBox="0 0 510 430" role="img" aria-label="A cheerful vintage computer waving from a stack of books beside a coffee mug.">
+          <defs>
+            <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2" cy="2" r="1.05" fill="#1c211f" stroke="none"/></pattern>
+            <pattern id="lines" width="5" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><path d="M0 0v6" stroke-width="2"/></pattern>
+            <path id="spark" d="M0 -21Q2 -2 16 0Q2 2 0 21Q-2 2 -16 0Q-2 -2 0 -21Z"/>
+            <clipPath id="crt"><path d="M174 116q2-12 15-13 67-5 132 0 12 2 15 13 3 43-1 84-2 12-15 15-62 5-132 0-12-1-14-15-5-44 0-84Z"/></clipPath>
+            <clipPath id="beam"><rect id="beam-rect" x="165" y="95" width="180" height="125"/></clipPath>
+          </defs>
+          <g data-in="spark"><g class="twinkle"><use href="#spark" transform="translate(63 86) rotate(-12) scale(1.18)" fill="#ff642b" stroke-width="2.5"/></g></g>
+          <g data-in="spark"><g class="twinkle"><use href="#spark" transform="translate(37 125) rotate(8) scale(.57)" fill="#1c211f"/></g></g>
+          <g data-in="spark"><g class="twinkle"><use href="#spark" transform="translate(435 277) rotate(11) scale(.91)" fill="#ff642b" stroke-width="3"/></g></g>
+          <g data-in="spark"><g class="twinkle"><use href="#spark" transform="translate(460 246) scale(.52)" fill="#1c211f"/></g></g>
+          <g id="marks"><path d="M310 39l7-21m8 26 19-16m-6 28 16-4M66 189l-15-6m17-10-19-17"/></g>
+          <!-- The desk and power cord -->
+          <g data-in="shadow"><ellipse cx="257" cy="383" rx="199" ry="17" fill="url(#dots)" stroke="none"/></g>
+          <path data-in="line" pathLength="1" d="M32 379h437" stroke-width="2.5"/>
+          <path data-in="line" pathLength="1" d="M86 388h70m240 2h44m40-11h8m-470 0h5" stroke-width="2.5"/>
+          <path data-in="cord" pathLength="1" d="M307 232c42 10 92 116 138 110 43-6 28-42 6-29-28 17-11 60 40 62" stroke-width="9"/>
+          <path data-in="cord" pathLength="1" d="M307 232c42 10 92 116 138 110 43-6 28-42 6-29-28 17-11 60 40 62" stroke="#fbf6e8" stroke-width="2"/>
+          <!-- Books -->
+          <g data-in="blue"><g id="blue-book"><g transform="rotate(-2 256 354)">
+            <path d="M121 320h212l60 16-7 39-200 3-68-15q-16-22 3-43Z" fill="#254ceb"/>
+            <path d="M121 320l63 17q-16 17 2 41l-68-15q-15-24 3-43Z" fill="#2346ca"/>
+            <path d="M121 320l63 17q-16 17 2 41l-68-15q-15-24 3-43Z" fill="url(#lines)" stroke="none"/>
+            <path d="M393 336l-209 1q-15 17 2 41l204-2q8 0 7-7l-4-1q-6-13 1-24 6-6-1-8Z" fill="#3657fe"/>
+            <path d="M392 344H189q-11 10 1 25l203-1q-6-13-1-24Z" fill="#fff9e9" stroke-width="2.5"/>
+            <path d="M188 351h75m-58 6h114m29-6h39m-70 11h58m-185 0h29" stroke-width="1.5"/>
+            <path id="bookmark" d="M291 352l-5 41 13-9 12 8 4-40Z" fill="#ff6026" stroke-width="2.5"/>
+            <path d="M134 326q-11 20 1 39m25-31q-11 16 0 36" stroke="#fcf7e8" stroke-width="4"/>
+          </g></g></g>
+          <g data-in="orange"><g id="orange-book">
+            <path d="M119 283l208 1 45 15-2 36-207 3-49-16q-17-23 5-39Z" fill="#ff622c"/>
+            <path d="M119 283l44 16q-14 17 0 39l-49-16q-17-23 5-39Z" fill="url(#dots)"/>
+            <path d="M372 299H163q-14 18 0 39l209-3q4-3-1-7-6-10 0-22 5-3 1-7Z" fill="#ff642b"/>
+            <path d="M370 306H167q-10 11 0 24l204-2q-6-10-1-22Z" fill="#fff9e9" stroke-width="2.3"/>
+            <path d="M163 313h98m-67 5 142-1m-167 7 28-1m99-11 71-1m-41 12 35-1" stroke-width="1.5"/>
+          </g></g>
+          <!-- Waving rubber-hose arm -->
+          <g id="arm" data-in="arm">
+            <path id="hose" d="M330 203q66 40 98-39" stroke-width="22"/>
+            <path id="hose-shine" d="M349 202q46 25 73-36" stroke="#fffcf1" stroke-width="2.5"/>
+            <g id="hand" transform="translate(420 139) rotate(17)">
+              <path d="M-24 20C-39 4-49 5-59-7c-8-10 1-21 12-17l17 7c-5-14-19-47-10-53 15-11 22 17 28 31-2-29-2-50 13-48 14 2 9 31 10 45 8-20 14-35 25-32 16 5 1 34-4 49 15-17 26-21 32-10C72-20 52-9 42 5 34 15 26 21 21 25Z" fill="#fffbef"/>
+              <path d="M-30-17q26 3 28 24m-10-46 2 9m21-12-1 12m22 5-6 10" stroke-width="2.8"/>
+              <path d="M-23 13q24 6 50-1l-6 13-44-1Z" fill="url(#dots)" stroke="none"/>
+              <path d="M-25 16q23 6 49 0c10-1 12 13 3 17q-24 8-53 0c-10-3-9-18 1-17Z" fill="#fffbef"/>
+              <path d="M-17 29q13 4 26 1" stroke-width="1.8"/>
+            </g>
+          </g>
+          <!-- Computer -->
+          <g data-in="computer"><g id="computer">
+            <path d="M129 245l190 2 4 37-165 6-29-12Z" fill="#1c211f"/>
+            <path d="M160 261l166-5v28l-166 5Z" fill="#e5d9bb"/>
+            <path d="M161 263l165-7v18l-165 6Z" fill="url(#dots)" stroke="none"/>
+            <g id="smoke" fill="#fffbef" stroke-width="2.8"><circle r="0"/><circle r="0"/><circle r="0"/><circle r="0"/></g>
+            <g id="head"><g transform="rotate(-5 226 168)">
+              <path d="M112 73q0-15 17-15l167-4q14-1 26 7l28 22-4 180-183 4q-8 0-15-6l-37-24q-8-6-8-18Z" fill="#ebdfbd"/>
+              <path d="M112 66l42 19 7 180-47-27q-11-7-11-23l5-132Z" fill="url(#dots)" stroke="none"/>
+              <path d="M111 68q3-10 15-10l176-4q10 0 19 7l26 19-183 9Z" fill="#fffbee"/>
+              <path d="M151 94q0-16 17-16l166-1q19 0 19 18l-1 156q0 17-17 17H168q-18 0-18-17Z" fill="#fff9e9"/>
+              <path d="M114 166v47m8-43v48m8-43v48m8-43v48" stroke-width="4"/>
+              <path d="M167 113q1-15 14-17 69-6 140 0 14 1 15 17 4 47-1 88-2 12-14 14-70 6-139 0-14-2-15-16-4-46 0-86Z" fill="#b2a987"/>
+              <path d="M174 116q2-12 15-13 67-5 132 0 12 2 15 13 3 43-1 84-2 12-15 15-62 5-132 0-12-1-14-15-5-44 0-84Z" fill="#1c211f"/>
+              <g clip-path="url(#crt)" stroke="none">
+                <g clip-path="url(#beam)">
+                  <rect id="screen" x="165" y="95" width="180" height="125" fill="#304ffa"/>
+                  <path d="M184 189q83 27 147-41l-1 49q-1 13-15 14-60 5-125 0-9-3-6-22Z" fill="url(#dots)" opacity=".55"/>
+                  <g id="ghosts" opacity="0"><use id="ghost-a" href="#face" style="color:#ff642b"/><use id="ghost-b" href="#face" style="color:#7fe3ff"/></g>
+                  <g id="face-front" style="color:#fff9e9">
+                    <g id="face" fill="currentColor" stroke="none">
+                      <g id="eyes">
+                        <g data-eyes="open"><ellipse cx="231" cy="146" rx="8.500" ry="17"/><ellipse cx="285" cy="146" rx="8.500" ry="17"/></g>
+                        <g data-eyes="happy" display="none" fill="none" stroke="currentColor" stroke-width="6"><path d="M219 151q12-20 24 0m30 0q12-20 24 0"/></g>
+                        <g data-eyes="dead" display="none" fill="none" stroke="currentColor" stroke-width="6"><path d="m222 137 18 18m0-18-18 18m36 0m18-18 18 18m0-18-18 18"/></g>
+                      </g>
+                      <g data-mouth="smile" fill="none" stroke="currentColor" stroke-width="5"><path d="M222 172c13 26 55 31 71-1m-75 3 7-5m65-1 7 5"/></g>
+                      <g data-mouth="grin" display="none" stroke="currentColor" stroke-width="5"><path d="M224 171q34 4 68-1-6 29-33 30-29 0-35-29Z"/></g>
+                      <g data-mouth="oh" display="none"><ellipse cx="258" cy="184" rx="8" ry="10"/></g>
+                      <g data-mouth="dead" display="none" fill="none" stroke="currentColor" stroke-width="5"><path d="M226 187q8-12 16 0t16 0 16 0 16 0"/></g>
+                    </g>
+                  </g>
+                  <g id="noise" fill="#fff9e9"></g>
+                </g>
+                <rect id="flash" x="165" y="95" width="180" height="125" fill="#fff9e9" opacity="0"/>
+              </g>
+              <path d="M180 144q3-28 12-31 34-4 57-3" stroke="#91b4ff" stroke-width="4.500"/>
+              <path d="M255 242h73" stroke-width="7"/>
+              <rect id="led" x="173" y="233" width="19" height="16" rx="4" fill="#ff6329" stroke-width="2.500"/>
+              <path d="M201 243h6" stroke-width="4"/>
+              <!-- The bug, and what happens to it -->
+              <g id="bug" display="none"><g id="bug-body">
+                <g id="bug-legs" stroke="#1c211f" stroke-width="2.600"><path d="M-5-7-9-14m9 7 0-8m5 8 5-7"/><path d="M-5 7-9 14m9-7 0 8m5-8 5 7"/></g>
+                <path d="M11-3q6-5 9-4M11 3q6 5 9 4" stroke-width="2"/>
+                <circle cx="9" r="5.500" fill="#1c211f" stroke="#fff9e9" stroke-width="1.200"/>
+                <ellipse rx="11" ry="8.500" fill="#ff642b" stroke-width="2.600"/>
+                <path d="M-10 0H9" stroke-width="2"/><path d="M-4-4h.1M3-4h.1M-4 4h.1M3 4h.1" stroke-width="3.400"/>
+              </g></g>
+              <g id="finder" display="none" stroke="#ffd75a" stroke-width="4"><path d="M-20-9v-11h11M9-20h11v11M20 9v11H9M-9 20h-11V9"/></g>
+              <g id="fixed" display="none"><circle r="17" fill="#97d787" stroke-width="3"/><path id="fixed-tick" pathLength="1" d="m-8 0 6 6 11-12" stroke-width="4"/></g>
+              <g id="burst" stroke-width="3.500" stroke="#ffd75a"></g>
+            </g></g>
+          </g></g>
+          <!-- Mug, saucer and steam -->
+          <g data-in="steam" stroke-width="3"><path id="steam-a" d="M64 271c-17-15 15-21 1-38"/><path id="steam-b" d="M84 272c-12-12 11-16 4-29"/></g>
+          <g data-in="saucer">
+            <path d="M14 361q1-11 68-10t65 11q-5 18-68 17-53 1-65-18Z" fill="#fff9ea"/>
+            <ellipse cx="82" cy="361" rx="51" ry="7" fill="url(#dots)" stroke-width="2"/>
+          </g>
+          <g data-in="mug"><g id="mug">
+            <path d="M48 300c-54-20-54 54 4 45l-1-12c-36 6-37-36-3-20Z" fill="#ff6329"/>
+            <path d="M38 295q0-9 41-9t41 9l-5 47q-5 21-35 21t-37-22Z" fill="#ff6329"/>
+            <ellipse cx="79" cy="295" rx="41" ry="9" fill="#fff4da"/>
+            <ellipse cx="79" cy="298" rx="33" ry="5" fill="#1c211f" stroke="none"/>
+            <path d="M44 303q8 37 32 57-29-1-32-24Z" fill="url(#dots)" stroke="none"/>
+            <path d="M108 313l-2 14" stroke="#fff1cd" stroke-width="3"/>
+            <path d="M72 319l10 8-10 8m14 0h9" stroke="#fff9ed" stroke-width="4"/>
+          </g></g>
+        </svg></template>
+      </div>
+    </div>
+    <section id="experience">
+      <h2><span>01</span> Professional work</h2>
+      <div class="work">
+        <article class="card assistant" data-project="askhr">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(-7 34 30)">
+              <path d="M14 9h30q8 0 8 8v14q0 7-8 7H26L12 48l2-10q-8 0-8-7V17q0-8 8-8Z" fill="#1c211f"/>
+              <path d="M12 5h30q8 0 8 8v14q0 7-8 7H24L10 44l2-10q-8 0-8-7V13q0-8 8-8Z" fill="#fffbee"/>
+              <path d="M14 15h25m-25 7h12"/>
+              <path d="M37 24h19q7 0 7 7v12q0 7-7 7l1 7-10-7H37q-7 0-7-7V31q0-7 7-7Z" fill="#4d6aff"/>
+              <path d="M40 36h.1m6.3 0h.1m6.3 0h.1" stroke="#fffbee" stroke-width="3.8"/>
+            </g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">AI engineering</p>
+          <h3 class="title"><a href="#askhr" aria-haspopup="dialog" aria-controls="project">AskHR</a></h3>
+          <p class="desc">A bilingual RAG agent for internal company use, built from scratch. I designed its evaluation framework, powered by local LLMs.</p>
+          <noscript><p class="desc">It answers HR questions and exposes tools that help employees with everyday tasks. I designed a custom evaluation framework powered by local LLMs. The system includes a model-agnostic architecture, a self-improving loop that refines the system prompt from evaluation results with human approval, and end-to-end observability with self-hosted Langfuse.</p></noscript>
+          <div class="meta">Refleqt <i></i> In-house product</div>
+        </article>
+        <article class="card vehicle" data-project="tme">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(-6 34 30)">
+              <rect x="9" y="39" width="11" height="15" rx="4" fill="currentColor"/><rect x="48" y="39" width="11" height="15" rx="4" fill="currentColor"/>
+              <path d="M12 25 17 12q1-4 6-4h22q5 0 6 4l5 13q6 4 6 9v9q0 4-5 4H11q-5 0-5-4v-9q0-5 6-9Z" fill="#ff7839"/>
+              <path d="m17 24 5-12h24l5 12Z" fill="#fffbee"/><path d="M9 26 4 24v-4h8m47 6 5-2v-4h-8M26 34h16m-16 5h16M8 44h52"/>
+              <circle cx="16" cy="35" r="5" fill="#fffbee"/><circle cx="52" cy="35" r="5" fill="#fffbee"/>
+              <path d="m26 20 4-5m1 5 4-5" stroke-width="1.6"/>
+            </g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">Car data platform</p>
+          <h3 class="title"><a href="#tme" aria-haspopup="dialog" aria-controls="project">Toyota Motor Europe</a></h3>
+          <p class="desc">I led quality for the platform that feeds car data to Toyota and Lexus websites across Europe. I designed its first automation framework from scratch and adopted agentic test development with AI coding agents.</p>
+          <noscript><p class="desc">The framework covers system, system integration and end-to-end testing, from factory data to marketing data across all European markets. I also set up CI pipelines with quality gates, introduced performance testing, and investigated and resolved production incidents under agreed SLAs.</p></noscript>
+          <div class="meta">Refleqt client <i></i> Java, Playwright + AI agents</div>
+        </article>
+        <article class="card retail" data-project="puma">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(-10 34 30)">
+              <path d="M4 35 9 12q10 10 19 2l3-4 16 20 12 5q6 2 5 11c-8 6-21 6-29 5L4 46Z" fill="#fffbee"/>
+              <path d="M4 35 9 12q10 10 19 2l3-4 16 20 12 5q-7 0-10 8l-21-3Z" fill="#99cf82"/>
+              <path d="M5 38q42 12 59 4M8 24q13 1 13 14m6-16 8-5m-4 10 8-5m-4 10 8-5"/>
+              <path d="M46 15 51 9m2 12 8-3"/>
+            </g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">International e-commerce</p>
+          <h3 class="title"><a href="#puma" aria-haspopup="dialog" aria-controls="project">PUMA</a></h3>
+          <p class="desc">I automated end-to-end testing for PUMA’s online stores across many international markets, working with AI coding agents to build the tests. I also validated new features and launches.</p>
+          <noscript><p class="desc">I built the tests in Playwright and TypeScript for the Salesforce storefronts, working with developers and business analysts before each release.</p></noscript>
+          <div class="meta">Refleqt client <i></i> TypeScript, Playwright + AI agents</div>
+        </article>
+        <article class="card cms" data-project="cms">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(7 34 30)">
+              <rect x="6" y="8" width="45" height="42" rx="4" fill="currentColor"/>
+              <rect x="9" y="5" width="45" height="42" rx="4" fill="#fffbee"/>
+              <path d="M9 16V9q0-4 4-4h37q4 0 4 4v7Z" fill="#ffc841"/>
+              <path d="M16 11h.1m5-.1h.1m5 0h.1" stroke-width="2.7"/>
+              <path d="M16 23h21m-21 7h15m-15 7h11"/>
+              <circle cx="48" cy="39" r="16" fill="#ffd75a"/>
+              <ellipse cx="48" cy="39" rx="7" ry="16" stroke-width="2"/>
+              <path d="M33 35q15-4 30 0M33 43q15 4 30 0" stroke-width="2"/>
+            </g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">Full-stack development</p>
+          <h3 class="title"><a href="#cms" aria-haspopup="dialog" aria-controls="project">Website + CMS</a></h3>
+          <p class="desc">I designed, built and launched a Hong Kong consultancy’s new website on my own, along with the CMS its team runs it with.</p>
+          <noscript><p class="desc">The site is in English, Simplified and Traditional Chinese. I built it with Payload CMS, Next.js and PostgreSQL, set up staging and production, added monitoring and tested restoring the database from a backup.</p></noscript>
+          <div class="meta">Independent <i></i> Payload CMS, Next.js + PostgreSQL</div>
+        </article>
+      </div>
+    </section>
+    <section id="projects">
+      <h2><span>02</span> Personal projects</h2>
+      <div class="projects">
+        <article class="card" data-project="dshline">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(-8 34 30)"><rect x="9" y="12" width="51" height="39" rx="5" fill="currentColor"/><rect x="6" y="8" width="51" height="39" rx="5" fill="#fffbee"/><path fill="#4d6aff" d="M6 20v-7q0-5 5-5h41q5 0 5 5v7Z"/><path d="M13 14h.2m5.4 0h.2m5.4 0h.2M17 27l8 6-8 6m14 0h10" stroke-width="3"/></g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">Developer tools</p>
+          <h3 class="title"><a href="#dshline" aria-haspopup="dialog" aria-controls="project">dshline + dshrs</a></h3>
+          <p class="desc">My open-source terminal interfaces for AI coding agents: dshline, and dshrs, a fullscreen version in Rust with voice dictation.</p>
+          <noscript><p class="desc">Earlier terminal output stays in place while tests and docs run in parallel. dshrs is a newer fullscreen Rust version with session history, turn review and a subagent dashboard. <a href="https://dshline.xyz/">dshline.xyz</a></p></noscript>
+          <div class="links"><a class="repo" href="https://github.com/riesbri/dshline" aria-label="dshline 26 stars, on GitHub, 10,000+ npm downloads"><svg aria-hidden="true"><use href="#github"/></svg>dshline <span class="stars" aria-hidden="true">★ 26</span><span class="npm" aria-hidden="true">10k+ downloads</span><svg aria-hidden="true"><use href="#out"/></svg></a><a class="repo" href="https://github.com/riesbri/dshrs" aria-label="dshrs on GitHub"><svg aria-hidden="true"><use href="#github"/></svg>dshrs <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+          <div class="meta">Open source <i></i> TypeScript + Rust</div>
+        </article>
+        <article class="card" data-project="aef" data-title="AI Application Evaluation Framework">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(7 34 30)"><path d="m5 36 29-14 28 14v5L34 55 5 41Z" fill="#1c211f"/><path d="m5 35 29-14 28 14-28 14Z" fill="#fffbee"/><path d="m5 27 29-14 28 14-28 14Z" fill="#fffbee"/><path d="m5 19 29-14 28 14-28 14Z" fill="#ff733b"/><path d="m24 18 2 5 10 1m5-9-9 4"/></g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">AI evaluation research</p>
+          <h3 class="title"><a href="#aef" aria-haspopup="dialog" aria-controls="project">AEF</a></h3>
+          <p class="desc">I designed a framework that tests entire AI applications, from RAG to agents. It exposed an agent with 100% correct answers but only 33% correct tool use.</p>
+          <noscript><p class="desc">AEF tests the whole application (model, retrieval, prompts and orchestration), changing one part at a time. It measures groundedness, retrieval recall, refusals, tool use and prompt-injection handling, and checks AI judges against human labels with Cohen’s kappa. The code is private; <a href="mailto:riesbri@gmail.com?subject=AEF%20walkthrough">ask me for the methodology</a>.</p></noscript>
+          <div class="meta">Python <i></i> Private research</div>
+        </article>
+        <article class="card" data-project="cartlytics">
+          <svg class="sketch" viewBox="0 0 68 60" aria-hidden="true">
+            <g transform="rotate(-8 34 30)">
+              <path d="M14 9h43v42l-5 5-6-5-5 5-6-5-5 5-6-5-5 5-5-5Z" fill="currentColor"/>
+              <path d="M10 5h43v42l-5 5-6-5-5 5-6-5-5 5-6-5-5 5-5-5Z" fill="#fffbee"/>
+              <path d="M17 13h14m-14 7h19m-19 7h10m15-14h4m-4 7h4M16 34h30m-29 6h13"/>
+              <circle cx="49" cy="39" r="13" fill="#a8d88d"/>
+              <path d="m43 39 4 4 8-9" stroke-width="3"/>
+            </g>
+          </svg>
+          <svg class="arrow" aria-hidden="true"><use href="#right"/></svg>
+          <p class="role">AI mobile app</p>
+          <h3 class="title"><a href="#cartlytics" aria-haspopup="dialog" aria-controls="project">Cartlytics</a></h3>
+          <p class="desc">Take a photo of a receipt and AI reads every item. Then ask about your spending and get a real answer.</p>
+          <noscript><p class="desc">A vision model reads the store, products, prices and categories from a receipt or PDF across languages and layouts. The AI layer runs on Gemini, Claude, OpenAI or a local model, and discount lines are applied to the right product so they never appear as negative purchases. The app is private; <a href="mailto:riesbri@gmail.com?subject=Cartlytics%20walkthrough">ask me for a walkthrough</a>.</p></noscript>
+          <div class="meta">Flutter + FastAPI <i></i> Private</div>
+        </article>
+      </div>
+      <details class="more">
+        <summary><span class="plus"><svg aria-hidden="true"><use href="#plus"/></svg></span>More projects <span class="count">8</span></summary>
+        <div class="shelf">
+          <ul>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="38" height="31" rx="4" fill="#fffbee"/><path d="M5 17v-5q0-4 4-4h30q4 0 4 4v5Z" fill="#4d6aff"/><path d="m22 23 17 8-8 2-3 8Z" fill="#ff733b"/></svg>
+            <div>
+              <h3>QwenWright</h3>
+              <p>A privacy-first web agent that runs on a local LLM. Give it a task in plain English and it controls the browser for you.</p>
+              <div class="meta">Python + MCP</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="12" rx="3" fill="#4d6aff"/><path d="M17 20h23v17q0 3-3 3H20q-3 0-3-3Z" fill="#fffbee"/><path d="M10 14h5m14 0h.1M23 27h11m-11 7h7"/><circle cx="36" cy="14" r="2.500" fill="#ffc841"/></svg>
+            <div>
+              <h3><a href="https://github.com/riesbri/dshbar">DshBar <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+              <p>Tracks Claude Code, Codex and DeepSeek agents from the macOS menu bar, and alerts you when one needs you.</p>
+              <div class="meta">Swift</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 40V28h8v12Zm12 0V20h8v20Zm12 0V25h8v15Z" fill="#a8d88d"/><circle cx="33" cy="13" r="8.500" fill="#ffc841"/><path d="M33 9v8M5 41h38"/></svg>
+            <div>
+              <h3 lang="zh-Latn">Cái Jì</h3>
+              <p>Personal finance with AI built in. Ask about your money in plain language and get AI forecasts for your portfolio.</p>
+              <div class="meta">Next.js + Gemini</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 14q0-3 3-3h32q3 0 3 3v6a5 5 0 0 0 0 9v6q0 3-3 3H8q-3 0-3-3v-6a5 5 0 0 0 0-9Z" fill="#ff733b" transform="rotate(-8 24 24)"/><path d="m31 10 4 25" stroke-dasharray="3 5"/><path d="m13 23 5 4-4 5m9-1 5-1"/></svg>
+            <div>
+              <h3>Flights CLI</h3>
+              <p>Flight search built for AI agents. Ask your agent for a trip in plain language and it compares fares from seven sources.</p>
+              <div class="meta">TypeScript + agent skill</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="6" width="28" height="33" rx="4" fill="#ff733b" transform="rotate(9 27 22)"/><rect x="7" y="8" width="28" height="33" rx="4" fill="#fffbee"/><path d="M21 14v4m-8 1h16m-3 0q-3 10-13 15m3-15q3 10 13 15"/></svg>
+            <div>
+              <h3 lang="zh-Latn">AiYu</h3>
+              <p>A lightweight Mandarin app that works offline, with HSK vocabulary and spaced repetition.</p>
+              <div class="meta">Flutter + PocketBase</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 7h28q5 0 5 5v16q0 5-5 5H23l-9 8v-8h-4q-5 0-5-5V12q0-5 5-5Z" fill="#a8d88d"/><path d="M14 16h15m-15 8h9"/><circle cx="36" cy="24" r="3" fill="#fffbee"/></svg>
+            <div>
+              <h3>Threadmap</h3>
+              <p>AI that follows your chats, remembers what you promised and drafts replies in your own voice. It runs on a local model, and you always press send.</p>
+              <div class="meta">TypeScript + local LLM</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 37 12 11q1-4 5-4h14q4 0 5 4l6 26q0 4-4 4H10q-4 0-4-4Z" fill="#ffc841"/><path d="M15 12q0-2 2-2h14q2 0 2 2l3 16q0 3-3 3H15q-3 0-3-3Z" fill="#fffbee"/><path d="M20 16v10m8-10-7 5 7 5"/></svg>
+            <div>
+              <h3>KEYFORGE</h3>
+              <p>A high-fidelity 3D configurator for a mechanical keyboard. Every texture and shape is generated in code.</p>
+              <div class="meta">Three.js + Next.js</div>
+            </div>
+          </li>
+          <li>
+            <svg class="doodle" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="#fffbee"/><path d="M24 24 24 6a18 18 0 0 1 16 10Z" fill="#a8d88d"/><circle cx="24" cy="24" r="9"/><circle cx="15" cy="31" r="2.500" fill="#ff733b"/></svg>
+            <div>
+              <h3><a href="https://github.com/riesbri/FlightScanner-ADSB">FlightScanner <svg aria-hidden="true"><use href="#out"/></svg></a></h3>
+              <p>Picks up nearby planes by radio, shows them on a live map and alerts me when something interesting flies over.</p>
+              <div class="meta">Java</div>
+            </div>
+          </li>
+          </ul>
+          <p class="walkthrough">Most of these are private. <a href="mailto:riesbri@gmail.com?subject=Project%20walkthrough">Ask me for a walkthrough.</a></p>
+        </div>
+      </details>
+    </section>
+    <section id="about">
+      <h2><span>03</span> A bit more about me</h2>
+      <p class="about-intro">I’m curious about how things work, and even more about how they break. I studied Computer Science at UPV in Spain, where I live.</p>
+      <div class="about">
+        <div>
+          <h3>Languages
+            <svg class="stand greeting" viewBox="0 0 112 62" aria-hidden="true"><g><path d="M20 9h77q9 0 9 9v23q0 9-9 9H41L27 62l1-12h-8q-9 0-9-9V18q0-9 9-9Z" fill="#1c211f"/><path d="M16 5h77q9 0 9 9v23q0 9-9 9H37L23 58l1-12h-8q-9 0-9-9V14q0-9 9-9Z" fill="#fffbee"/><text x="54" y="33" text-anchor="middle">¡Hola!</text></g></svg></h3>
+          <ul>
+            <li data-hello="¡Hola!"><span lang="es">Español</span> <small>Native</small></li>
+            <li data-hello="Hello!"><span>English</span> <small>Native</small></li>
+            <li data-hello="Bon dia!"><span lang="ca">Valencià / Català</span> <small>Native</small></li>
+            <li data-hello="你好！"><span lang="zh-Hans">中文</span> <small>Mandarin, good</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certifications
+            <svg class="stand seal" viewBox="0 0 62 62" aria-hidden="true"><path class="ribbon" d="m20 35-7 24 10-5 7 7 4-20Z" fill="#2a49e8"/><path class="ribbon" d="m42 35 7 24-10-5-7 7-4-20Z" fill="#2a49e8"/><g class="rosette"><path d="m31 2 6 5 8-2 3 7 8 3-2 8 5 6-5 6 2 8-8 3-3 7-8-2-6 5-6-5-8 2-3-7-8-3 2-8-5-6 5-6-2-8 8-3 3-7 8 2Z" transform="translate(3.1 1.5) scale(.9)" fill="#ffc841"/><circle cx="31" cy="27.500" r="14" fill="#fffbee"/></g><path class="tick" pathLength="1" d="m24 28 5 5 10-11" stroke-width="3"/></svg></h3>
+          <ul>
+            <li>Claude Certified Architect <small>Foundations</small></li>
+            <li>ISTQB AI Testing <small>CT-AI v2.0</small></li>
+            <li>ISTQB Test Automation Engineering <small>Advanced Level</small></li>
+            <li>ISTQB Performance Testing</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Presentations
+            <svg class="stand mic" viewBox="0 0 76 62" aria-hidden="true"><path d="M38 40v17m-13 3h26" stroke-width="3"/><path d="M22 24v2q0 15 16 15t16-15v-2"/><g class="capsule"><rect x="28" y="3" width="20" height="32" rx="10" fill="#ff733b"/><path d="M28 21h20M34 9v6m7-6v6" stroke-width="2"/></g><path class="wave" d="M15 13q-4 7 0 14"/><path class="wave" d="M61 13q4 7 0 14"/><path class="wave late" d="M7 8q-7 12 0 24"/><path class="wave late" d="M69 8q7 12 0 24"/></svg></h3>
+          <ul>
+            <li>Tracing AI assistants with Langfuse <small>Refleqt, Belgium</small></li>
+            <li>Trend monitoring framework <small>Refleqt</small></li>
+            <li>Performance testing with Gatling <small>UPV</small></li>
+            <li>From university to a first job <small>UPV</small></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="postcard">
+      <div>
+        <h2>Get in <em>touch.</em></h2>
+        <div class="address">
+          <a href="mailto:riesbri@gmail.com">riesbri@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <button id="copy-email" aria-label="Copy email address" title="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4q-1 0-1-2V5q0-2 2-2h9q2 0 2 2v1"/></svg>
+          </button>
+        </div>
+        <span role="status" id="copy-status"></span>
+      </div>
+      <svg class="flight" viewBox="0 0 360 205" aria-hidden="true">
+        <defs>
+          <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0v6" stroke-width="2.5"/></pattern>
+        </defs>
+        <path d="M10 149c45 55 130 40 122-1-6-34-68-15-39 16 32 35 101-3 124-50" stroke-dasharray="6 8" stroke-width="2.6"/>
+        <g stroke-width="3.4">
+          <path d="M149 72 332 16l-60 144-54-47-39 28 8-45Z" fill="#1c211f" transform="translate(1 5)"/>
+          <path d="M149 72 332 16l-60 144-54-47-39 28 8-45Z" fill="#fffdf5"/>
+          <path d="M187 96 332 16l-114 97-39 28Z" fill="#ff743d"/>
+          <path d="m179 141 24-41 15 13Z" fill="url(#hatch)"/>
+          <path d="M203 100 332 16" stroke-width="2.7"/>
+          <path d="m117 65-19-3m23-12-27-15m39 4-12-16m186 123 12 10m-3-24 21 5"/>
+          <path d="M64 82q2 16 15 19-13 2-15 19-2-17-15-19 13-3 15-19Zm165 70q2 16 15 19-13 2-15 19-2-17-15-19 13-3 15-19Z" fill="#ff712e" stroke-width="2.5"/>
+        </g>
+      </svg>
+    </div>
+    <div class="signoff">
+      <div class="links">
+        <a href="https://github.com/riesbri" rel="me"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/ricardo-esteve-brines/" rel="me"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+        <a href="Ricardo-Esteve-Brines-CV.pdf" download type="application/pdf"><svg aria-hidden="true"><use href="#doc"/></svg>CV<span class="pdf"> (PDF)</span></a>
+      </div>
+      <a href="#top">Back to top <svg aria-hidden="true"><use href="#right"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="project" aria-labelledby="project-name">
+    <form method="dialog"><button aria-label="Close project" autofocus><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+    <h2 id="project-name"></h2>
+    <div id="project-body"></div>
+  </dialog>
+  <template id="player">
+    <figure class="demo">
+      <figcaption>
+        <span>Illustrative demo</span>
+        <div class="track" aria-hidden="true"><div></div></div>
+        <button type="button" aria-label="Pause animation">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="pause" d="M8 5v14m8-14v14" stroke-width="4"/>
+            <path class="play" d="M6 4v16l13-8Z" fill="currentColor"/>
+            <path class="replay" d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/>
+          </svg>
+        </button>
+      </figcaption>
+    </figure>
+  </template>
+  <template id="askhr">
+    <div class="meta">AI Engineer · Refleqt</div>
+    <svg class="scene" viewBox="0 0 480 244" role="img" aria-label="An employee asks about leave. The assistant links its answer to the relevant section of a sample HR policy.">
+      <g data-cue="pop 0 470">
+        <path d="M59 166c-51 8-49 57 1 44m67-43q50-4 38 25"/>
+        <path fill="#ff803f" d="M27 89h107l16 16v75H43l-16-16Z"/>
+        <path d="m134 89 16 16m-16 60 16 15m-8-64v22"/>
+        <rect x="26" y="87" width="109" height="79" rx="9" fill="#fff9e9"/>
+        <rect x="37" y="97" width="87" height="49" rx="10" fill="#23302e"/>
+        <g stroke="#fff9e9" stroke-width="4"><g data-cue="blink 900 2500"><path d="M61 114v9m38-9v9"/></g><path d="M72 127q8 11 16 0"/></g>
+        <path d="M37 156h13m46 0h24"/><circle cx="58" cy="156" r="2" fill="#ff7131"/>
+        <path fill="#fff9e9" d="M43 180h92l10 23v6H33v-6Zm-10 23h112"/><path d="M52 188h76m-79 7h82M66 188v7m16-7v7m16-7v7m16-7v7"/>
+        <path d="m48 73-10-12m26 6-4-20m20 19 5-10" stroke-width="3"/>
+      </g>
+      <g data-cue="rise 350 450">
+        <path d="M175 23h266q15 0 15 15v20q0 14-15 14h-7l5 14-23-14H175q-15 0-15-14V38q0-15 15-15Z" fill="#2849e8"/>
+        <text x="184" y="55" fill="white">How do I request leave?</text>
+      </g>
+      <g data-cue="vanish 1810 140">
+        <circle data-cue="pop 900 280" cx="188" cy="122" r="5" fill="#2a49e8"/><circle data-cue="pop 1100 280" cx="209" cy="122" r="5" fill="#2a49e8"/><circle data-cue="pop 1300 280" cx="230" cy="122" r="5" fill="#2a49e8"/>
+      </g>
+      <g data-cue="rise 1910 440">
+        <path d="M181 97h207q14 0 14 14v23q0 14-14 14H191l-25 12 5-17q-5-3-5-11v-21q0-14 15-14Z" fill="#fffdf5"/>
+        <text x="181" y="130">Use the HR portal.</text>
+        <g data-cue="pop 2520 380"><rect x="358" y="106" width="33" height="33" rx="8" fill="#ffda60"/><text x="370" y="130">1</text></g>
+      </g>
+      <path data-cue="draw 2900 780" pathLength="1" d="M409 121c45-2 57 47 24 70m0-14v14l14 1" stroke="#2a49e8" stroke-width="3"/>
+      <g data-cue="rise 3540 470">
+        <rect x="192" y="179" width="230" height="46" rx="8" fill="#1c211f"/>
+        <rect x="189" y="175" width="230" height="46" rx="8" fill="#fffdf5"/>
+        <path fill="#ffda60" d="M203 185h16l7 7v19h-23Zm16 0v8h7m-17 6h11m-11 5h8"/>
+        <path data-cue="wipe 4160 650" d="M237 202l167-3" stroke="#ffdf68" stroke-width="12"/>
+        <text x="237" y="205">Leave policy · § 2</text>
+      </g>
+    </svg>
+    <p>AskHR is a bilingual RAG agent for internal company use. It answers HR questions and exposes tools that help employees with everyday tasks. We built it from scratch in a team of four.</p>
+    <p>I designed its custom evaluation framework, powered by local LLMs. I also experimented with decision models. Evaluation results feed a self-improving loop that refines the system prompt, and a person approves each change before production.</p>
+    <p>A model-agnostic architecture makes it easy to switch providers and models, hosted or local. I introduced end-to-end observability with self-hosted Langfuse, which exposed translation latency and redundant tool calls.</p>
+    <p>I also made architecture decisions on retrieval, evaluation and observability. We ship through a software-factory-style pipeline where AI coding agents build, review and merge tickets.</p>
+  </template>
+  <template id="tme">
+    <div class="meta">Quality lead · Automation · Client assignment via Refleqt</div>
+    <svg class="scene" style="--tint:#ffe6d4" viewBox="0 0 480 322" role="img" aria-label="Factory data fills in a car page on a Toyota website. A test notices that the page shows 17-inch wheels where the factory says 18, and the page is corrected.">
+      <defs><clipPath id="showroom"><rect x="22" y="60" width="282" height="168"/></clipPath></defs>
+      <g data-cue="rise 0 450">
+        <rect x="25" y="19" width="440" height="216" rx="12" fill="#1c211f"/>
+        <rect x="20" y="14" width="440" height="216" rx="12" fill="#fffdf5"/>
+        <path d="M21 59h281v170H32q-11 0-11-11Z" fill="#dfe6ff" stroke="none"/>
+        <path d="M21 194h281v35H32q-11 0-11-11Z" fill="#c9d3fb" stroke="none"/>
+        <rect x="20" y="14" width="440" height="216" rx="12"/>
+        <path d="M20 59h440M303 59v171"/>
+        <path transform="translate(33 18) scale(1.55)" fill="#eb0a1e" stroke="none" d="M12 3.848C5.223 3.848 0 7.298 0 12c0 4.702 5.224 8.152 12 8.152S24 16.702 24 12c0-4.702-5.223-8.152-12-8.152zm7.334 3.839c0 1.08-1.725 1.913-4.488 2.246-.26-2.58-1.005-4.279-1.963-4.913 2.948.184 6.45 1.227 6.45 2.667zM12 16.401c-.96 0-1.746-1.5-1.808-4.389.577.047 1.18.072 1.808.072.628 0 1.23-.025 1.807-.072-.061 2.89-.847 4.389-1.807 4.389zm0-6.308c-.59 0-1.155-.019-1.69-.054.261-1.728.92-3.15 1.69-3.15.77 0 1.428 1.422 1.689 3.15-.535.034-1.099.054-1.689.054zm-.882-5.075c-.956.633-1.706 2.333-1.964 4.915C6.391 9.6 4.665 8.767 4.665 7.687c0-1.44 3.504-2.49 6.453-2.669zM2.037 11.68a5.265 5.265 0 011.048-3.164c.27 1.547 2.522 2.881 5.972 3.37V12c0 3.772.879 6.203 2.087 6.97-5.107-.321-9.107-3.48-9.107-7.29zm10.823 7.29c1.207-.767 2.087-3.198 2.087-6.97v-.115c3.447-.488 5.704-1.826 5.972-3.37a5.26 5.26 0 011.049 3.165c-.004 3.81-4.008 6.969-9.109 7.29z"/>
+        <text x="80" y="44" style="font-size:20px;font-weight:760;letter-spacing:.04em">TOYOTA</text>
+        <path d="M336 37h34m16 0h26m18-6h16m-16 6h16m-16 6h16" stroke-width="3"/>
+      </g>
+      <g clip-path="url(#showroom)">
+        <g data-cue="drive 300 1300">
+          <g transform="translate(39 100)">
+            <ellipse cx="122" cy="104" rx="118" ry="5" fill="#1c211f" stroke="none"/>
+            <path d="M7 72Q0 45 18 40l14-3Q46 14 60 10q12-5 30-5h36q24 0 40 14l22 18 34 6q20 4 22 20l1 13q0 6-6 6H13q-5 0-6-7Z" fill="#fffdf5"/>
+            <path data-cue="paint 3050 650" d="M7 72Q0 45 18 40l14-3Q46 14 60 10q12-5 30-5h36q24 0 40 14l22 18 34 6q20 4 22 20l1 13q0 6-6 6H13q-5 0-6-7Z" fill="#f0402f"/>
+            <path d="M46 38Q58 17 74 15h24v23Zm61 0V15h20q18 0 32 11l14 12Z" fill="#26343f"/>
+            <path d="m62 33 9-12m8 12 9-12m38 12 9-12" stroke="#8ea3b5" stroke-width="3"/>
+            <path d="M102 42v36M84 49h11m16 0h11M30 78h184"/>
+            <path d="M243 57h-15l-11-9 18 1ZM6 52h13l4-8H10Z" fill="#ffda60"/>
+            <path d="M172 38l3-8h9l3 9" fill="#1c211f"/>
+            <g transform="translate(57 80)">
+            <g data-cue="spin 300 1300"><circle r="24" fill="#1c211f"/><circle r="13" fill="#d9dcd6"/><path d="M0-12V12M-12 0h24"/></g>
+            <g data-cue="pop 5550 450"><circle r="18" fill="#fffdf5"/><path d="M0 0V-17M0 0l16-5M0 0l10 14M0 0l-10 14M0 0l-16-5" stroke-width="4"/><circle r="4" fill="#fffdf5"/></g>
+          </g>
+            <g transform="translate(194 80)">
+            <g data-cue="spin 300 1300"><circle r="24" fill="#1c211f"/><circle r="13" fill="#d9dcd6"/><path d="M0-12V12M-12 0h24"/></g>
+            <g data-cue="pop 5550 450"><circle r="18" fill="#fffdf5"/><path d="M0 0V-17M0 0l16-5M0 0l10 14M0 0l-10 14M0 0l-16-5" stroke-width="4"/><circle r="4" fill="#fffdf5"/></g>
+          </g>
+          </g>
+        </g>
+        <path data-cue="pop 5950 400" fill="#ffc844" d="M276 78q2 13 13 15-11 2-13 15-2-13-13-15 11-2 13-15Z"/>
+      </g>
+      <g data-cue="rise 1000 400">
+        <path d="M24 304v-34l17-11v11l17-11v11l17-11v45Z" fill="#ff7839"/><path d="M80 304v-50h9v50" fill="#fffdf5"/>
+        <path d="M34 284h8m9 0h8M16 304h448"/>
+        <text x="106" y="258" style="font-size:20px">Factory data</text>
+      </g>
+      <g data-cue="pop 1500 350"><rect x="106" y="270" width="78" height="34" rx="7" fill="#ffda60"/><text x="145.0" y="293" text-anchor="middle" style="font-size:19.5px">Hybrid</text></g>
+      <g data-cue="vanish 2470 60"><g data-cue="appear 1950 40"><g data-cue="send 1950 520" style="--x:215px;--y:-190px"><rect x="106" y="270" width="78" height="34" rx="7" fill="#ffda60"/><text x="145.0" y="293" text-anchor="middle" style="font-size:19.5px">Hybrid</text></g></g></g>
+      <g data-cue="pop 1650 350"><rect x="196" y="270" width="56" height="34" rx="7" fill="#ffda60"/><text x="224.0" y="293" text-anchor="middle" style="font-size:19.5px">Red</text></g>
+      <g data-cue="vanish 3070 60"><g data-cue="appear 2550 40"><g data-cue="send 2550 520" style="--x:150px;--y:-141px"><rect x="196" y="270" width="56" height="34" rx="7" fill="#ffda60"/><text x="224.0" y="293" text-anchor="middle" style="font-size:19.5px">Red</text></g></g></g>
+      <g data-cue="pop 1800 350"><rect x="264" y="270" width="112" height="34" rx="7" fill="#ffda60"/><text x="320.0" y="293" text-anchor="middle" style="font-size:19.5px">18″ wheels</text></g>
+      <g data-cue="vanish 3820 60"><g data-cue="appear 3300 40"><g data-cue="send 3300 520" style="--x:60px;--y:-92px"><rect x="264" y="270" width="112" height="34" rx="7" fill="#ffda60"/><text x="320.0" y="293" text-anchor="middle" style="font-size:19.5px">18″ wheels</text></g></g></g>
+      <g>
+        <g data-cue="pop 2430 350"><rect x="314" y="73" width="134" height="40" rx="8" fill="#fffdf5"/><text x="325" y="99" style="font-size:20px">Hybrid</text><circle cx="430" cy="93" r="12" fill="#97d787"/><path data-cue="draw 2680 300" pathLength="1" d="m424 93 5 5 8-9" stroke-width="3"/></g>
+        <g data-cue="pop 3030 350"><rect x="314" y="122" width="134" height="40" rx="8" fill="#fffdf5"/><text x="325" y="148" style="font-size:20px">Red</text><circle cx="430" cy="142" r="12" fill="#97d787"/><path data-cue="draw 3280 300" pathLength="1" d="m424 142 5 5 8-9" stroke-width="3"/></g>
+        <g data-cue="vanish 5500 80"><g data-cue="pop 3780 350">
+          <rect x="314" y="171" width="134" height="40" rx="8" fill="#fffdf5"/>
+          <rect data-cue="appear 4350 120" x="314" y="171" width="134" height="40" rx="8" fill="#ffb08a"/>
+          <text x="322" y="197" style="font-size:17px">17″ wheels</text>
+          <g data-cue="pop 4350 350"><circle cx="433" cy="191" r="12" fill="#f0402f"/><path d="m428 186 10 10m0-10-10 10" stroke="#fffdf5" stroke-width="3"/></g>
+        </g></g>
+        <g data-cue="pop 5500 350"><rect x="314" y="171" width="134" height="40" rx="8" fill="#fffdf5"/><text x="322" y="197" style="font-size:17px">18″ wheels</text><circle cx="433" cy="191" r="12" fill="#97d787"/><path data-cue="draw 5750 300" pathLength="1" d="m427 191 5 5 8-9" stroke-width="3"/></g>
+      </g>
+      <g data-cue="vanish 5500 200" stroke="#2a49e8" stroke-width="3.500">
+        <rect data-cue="draw 4450 450" pathLength="1" x="308" y="165" width="146" height="52" rx="12"/>
+        <path data-cue="draw 4750 350" pathLength="1" d="M340 217v47"/>
+        <rect data-cue="draw 4950 400" pathLength="1" x="258" y="264" width="124" height="46" rx="12"/>
+      </g>
+    </svg>
+    <p>CarDB is the platform that feeds car data to Toyota and Lexus websites across Europe, including the options you see when you build a car online. I was the team’s first dedicated quality lead.</p>
+    <p>I designed its first automation framework from scratch, covering system, system integration and end-to-end testing. It validates complex flows from factory data to marketing data across all European markets. I adopted agentic test development, directing AI coding agents to build and extend the tests. The team released with more confidence, new features had fewer bugs, and long-standing ones came to light.</p>
+    <p>I also set up CI pipelines with quality gates, introduced performance testing and monitored API performance in Datadog. When production incidents came in, I investigated and resolved them under agreed SLAs, using ServiceNow, AWS CloudWatch and S3.</p>
+  </template>
+  <template id="puma">
+    <div class="meta">QA Engineer (automation) · Client assignment via Refleqt</div>
+    <svg class="scene" style="--tint:#e7f2db" viewBox="0 0 480 334" role="img" aria-label="A PUMA product page on a phone. The same shopping test runs in the United Arab Emirates, Mexico and Vietnam, checking the price and the button in Arabic, Spanish and Vietnamese, then adds a sneaker to the bag.">
+      <g data-cue="rise 0 450">
+        <rect x="37" y="15" width="178" height="312" rx="26" fill="#1c211f"/>
+        <rect x="33" y="10" width="180" height="312" rx="26" fill="#1c211f"/>
+        <rect x="41" y="18" width="164" height="296" rx="19" fill="#fffdf5"/>
+        <path transform="translate(53 22) scale(1.45)" fill="#1c211f" stroke="none" d="M23.845 3.008c-.417-.533-1.146-.106-1.467.08-2.284 1.346-2.621 3.716-3.417 5.077-.626 1.09-1.652 1.89-2.58 1.952-.686.049-1.43-.084-2.168-.405-1.807-.781-2.78-1.792-3.017-1.97-.487-.37-4.23-4.015-7.28-4.164 0 0-.372-.75-.465-.763-.222-.025-.45.451-.616.501-.15.053-.413-.512-.565-.487-.153.02-.302.586-.6.877-.22.213-.486.2-.637.463-.052.096-.034.265-.093.42-.127.32-.551.354-.555.697 0 .381.357.454.669.72.248.212.265.362.554.461.258.088.632-.187.964-.088.277.081.543.14.602.423.054.256 0 .658-.34.613-.112-.015-.598-.174-1.198-.11-.725.077-1.553.309-1.634 1.11-.041.447.514.97 1.055.866.371-.071.196-.506.399-.716.267-.27 1.772.944 3.172.944.593 0 1.031-.15 1.467-.605.04-.029.093-.102.155-.11a.632.632 0 01.195.088c1.131.897 1.984 2.7 6.13 2.721.582.007 1.25.279 1.796.777.48.433.764 1.125 1.037 1.825.418 1.053 1.161 2.069 2.292 3.203.06.068.99.78 1.06.833.012.01.084.167.053.255-.02.69-.123 2.67 1.365 2.753.366.02.275-.231.275-.41-.005-.341-.065-.685.113-1.04.253-.478-.526-.709-.509-1.756.019-.784-.645-.651-.984-1.25-.19-.343-.368-.532-.35-.946.073-2.38-.517-3.948-.805-4.327-.227-.294-.423-.403-.207-.54 1.24-.815 1.525-1.574 1.525-1.574.66-1.541 1.256-2.945 2.075-3.57.166-.12.589-.44.852-.56.763-.362 1.173-.578 1.388-.788.356-.337.635-1.053.294-1.48z"/>
+        <path d="M168 34h22l3 20h-28Zm5 2v-3a6 6 0 0 1 12 0v3"/>
+        <path d="M41 63h164v112H41Z" fill="#cfe9bd"/>
+        <circle cx="123" cy="119" r="46" fill="#e7f6dc" stroke="none"/>
+        <g transform="translate(47 72) scale(.5) rotate(-8 150 100)">
+          <g id="sneaker">
+            <path fill="#ff8a5c" stroke-width="4" d="M37 114q0-30 11-68 5-12 15-3 27 31 65 9l8-21q4-9 12-1l65 69 44 14q22 9 15 34l-22 8H39q-12-11-2-41Z"/>
+            <path fill="#fffdf5" stroke-width="4" d="M212 100q-19 8-20 36h80q6-17-14-23Z"/>
+            <path fill="#1c211f" stroke="none" d="M52 128Q112 122 140 72l17 15q-14 32-44 44Z"/>
+            <path d="M128 52 190 106m-47-34 22-12m-5 25 21-12m-5 26 21-12" stroke-width="5"/>
+            <path d="M31 116q53-2 110 17 70 21 132-3l1 14q0 12-24 16-69 7-134-12l-80-9q-10-2-5-23Z" fill="#fffdf5" stroke-width="4"/>
+          </g>
+        </g>
+        <path d="M55 184h70" stroke-width="4"/>
+        <g stroke-width="2"><rect x="54" y="228" width="30" height="24" rx="6"/><rect x="90" y="228" width="30" height="24" rx="6" fill="#1c211f"/><rect x="126" y="228" width="30" height="24" rx="6"/><rect x="162" y="228" width="30" height="24" rx="6"/></g>
+        <g data-cue="settle 6250 350"><rect x="52" y="263" width="142" height="38" rx="10" fill="#1c211f"/></g>
+        <g data-cue="vanish 2680 120"><g data-cue="rise 1000 300" lang="ar"><text x="192" y="215" text-anchor="end" class="headline" style="font-size:26px">AED 399</text><text x="123" y="288" text-anchor="middle" fill="white" style="font-size:17.5px;letter-spacing:0">أضف إلى الحقيبة</text></g></g>
+        <g data-cue="vanish 4480 120"><g data-cue="rise 2800 300" lang="es-MX"><text x="54" y="215" class="headline" style="font-size:26px">$1,999</text><text x="123" y="288" text-anchor="middle" fill="white" style="font-size:17px">Agregar al carrito</text></g></g>
+        <g data-cue="rise 4600 300" lang="vi"><text x="54" y="215" class="headline" style="font-size:26px">2.500.000 ₫</text><text x="123" y="288" text-anchor="middle" fill="white" style="font-size:20px">Thêm vào giỏ</text></g>
+      </g>
+      <g stroke="#2a49e8" stroke-width="3.500">
+        <rect data-cue="flash 1350 550" x="87" y="193" width="112" height="30" rx="7"/><rect data-cue="flash 1850 600" x="46" y="257" width="154" height="50" rx="14"/>
+        <rect data-cue="flash 3150 550" x="47" y="193" width="112" height="30" rx="7"/><rect data-cue="flash 3650 600" x="46" y="257" width="154" height="50" rx="14"/>
+        <rect data-cue="flash 4950 550" x="47" y="193" width="150" height="30" rx="7"/><rect data-cue="flash 5450 600" x="46" y="257" width="154" height="50" rx="14"/>
+      </g>
+      <g data-cue="vanish 7050 80"><g data-cue="appear 6450 60"><g data-cue="tobag 6450 620"><g transform="translate(47 72) scale(.5) rotate(-8 150 100)"><use href="#sneaker"/></g></g></g></g>
+      <g data-cue="pop 7000 400"><circle cx="193" cy="33" r="11" fill="#ff7839"/><text x="193" y="39" text-anchor="middle" style="font-size:16px">1</text></g>
+      <g data-cue="rise 200 450"><text x="244" y="50" class="headline" style="font-size:29px">One shopping test,</text><text x="244" y="82" class="headline" style="font-size:29px">many markets</text></g>
+      <g data-cue="rise 350 400"><rect x="244" y="106" width="216" height="41" rx="9" fill="#fffdf5"/><g transform="translate(256 116.5)"><rect width="30" height="20" rx="3" fill="#fffdf5"/><path d="M8 0h19q3 0 3 3v4H8Z" fill="#1f8a4c" stroke="none"/><path d="M8 13h22v4q0 3-3 3H8Z" fill="#1c211f" stroke="none"/><path d="M3 0h6v20H3q-3 0-3-3V3q0-3 3-3Z" fill="#e0322b" stroke="none"/><rect width="30" height="20" rx="3" stroke-width="2"/></g><text x="297" y="133" style="font-size:21px">UAE</text></g>
+      <rect data-cue="flash 900 1650" x="244" y="106" width="216" height="41" rx="9" stroke="#2a49e8" stroke-width="4"/>
+      <g data-cue="pop 2400 300"><circle cx="440" cy="126.5" r="12" fill="#97d787"/><path data-cue="draw 2500 300" pathLength="1" d="m434 126.5 5 5 8-9" stroke-width="3"/></g>
+      <g data-cue="rise 480 400"><rect x="244" y="156" width="216" height="41" rx="9" fill="#fffdf5"/><g transform="translate(256 166.5)"><rect width="30" height="20" rx="3" fill="#fffdf5"/><path d="M3 0h7v20H3q-3 0-3-3V3q0-3 3-3Z" fill="#1f8a4c" stroke="none"/><path d="M20 0h7q3 0 3 3v14q0 3-3 3h-7Z" fill="#e0322b" stroke="none"/><circle cx="15" cy="10" r="2.500" fill="#9a6a3a" stroke="none"/><rect width="30" height="20" rx="3" stroke-width="2"/></g><text x="297" y="183" style="font-size:21px">Mexico</text></g>
+      <rect data-cue="flash 2700 1650" x="244" y="156" width="216" height="41" rx="9" stroke="#2a49e8" stroke-width="4"/>
+      <g data-cue="pop 4200 300"><circle cx="440" cy="176.5" r="12" fill="#97d787"/><path data-cue="draw 4300 300" pathLength="1" d="m434 176.5 5 5 8-9" stroke-width="3"/></g>
+      <g data-cue="rise 610 400"><rect x="244" y="206" width="216" height="41" rx="9" fill="#fffdf5"/><g transform="translate(256 216.5)"><rect width="30" height="20" rx="3" fill="#e0322b"/><path d="m15 4 1.500 4.300h4.500l-3.600 2.700 1.300 4.400-3.700-2.600-3.700 2.600 1.300-4.400L9 8.300h4.500Z" fill="#ffd13b" stroke="none"/><rect width="30" height="20" rx="3" stroke-width="2"/></g><text x="297" y="233" style="font-size:21px">Vietnam</text></g>
+      <rect data-cue="flash 4500 1650" x="244" y="206" width="216" height="41" rx="9" stroke="#2a49e8" stroke-width="4"/>
+      <g data-cue="pop 6000 300"><circle cx="440" cy="226.5" r="12" fill="#97d787"/><path data-cue="draw 6100 300" pathLength="1" d="m434 226.5 5 5 8-9" stroke-width="3"/></g>
+      <g data-cue="rise 6500 400"><text x="246" y="287" style="font-size:20px">+ Chile, Argentina</text><text x="260" y="311" style="font-size:20px">and more</text></g>
+    </svg>
+    <p>PUMA runs its international online stores on Salesforce. I developed end-to-end test automation for them in Playwright and TypeScript, covering a wide range of countries. I used AI coding agents to build the tests.</p>
+    <p>I also validated new features and market launches, working with developers and business analysts to make each release reliable.</p>
+  </template>
+  <template id="cms">
+    <div class="meta">Independent client · Hong Kong</div>
+    <svg class="scene" style="--tint:#fff0bf" viewBox="0 0 480 244" role="img" aria-label="A page about Hong Kong switches from English to Traditional Chinese and is reviewed before publishing.">
+      <g data-cue="rise 0 520">
+        <rect x="41" y="27" width="365" height="192" rx="12" fill="#1c211f"/>
+        <rect x="36" y="22" width="365" height="192" rx="12" fill="#fffdf5"/>
+        <path d="M36 58V34q0-12 12-12h341q12 0 12 12v24Z" fill="#ffcd49"/>
+        <path d="M53 40h.1m13 0h.1m13 0h.1" stroke-width="6"/>
+        <path d="M114 40h159" stroke-width="5" stroke="#fffdf5"/>
+        <g data-cue="vanish 1620 200"><text x="60" y="107" class="headline">Welcome</text></g>
+        <g data-cue="rise 1800 430"><text x="60" y="107" class="headline" lang="zh-Hant">歡迎</text></g>
+        <path d="M61 130h118m-118 13h99m-99 13h111" stroke-width="4"/>
+        <rect x="61" y="173" width="78" height="22" rx="6" fill="#a7b8ff"/><path d="M87 184h26m-7-6 7 6-7 6"/>
+        <g transform="translate(207 76)">
+          <rect width="175" height="119" rx="6" fill="#d5e7ff"/>
+          <circle cx="130" cy="29" r="15" fill="#ffbd43"/>
+          <path d="M0 75 32 43l41 29 44-13 22-15 36 26v43q0 6-6 6H6q-6 0-6-6Z" fill="#a6d797"/>
+          <path d="M12 91V57h17v34h9V32l28-18v77h12V47h19v44h15V68h20v23Z" fill="#fff9e9"/>
+          <path d="M38 34l28 24-28 30m28-74L38 34v-19m28-1V6m20 41V35m-65 31v12m66-22v18"/>
+          <path d="M0 90h175v23q0 6-6 6H6q-6 0-6-6Z" fill="#8bacff"/>
+          <path d="M12 101h31m13 8h12m11-8h14" stroke="#fffdf5" stroke-width="3"/>
+          <g data-cue="sail 0 4200"><path d="M111 94h46l-10 10h-28Z" fill="#fffdf5"/><path d="M133 93V53l-20 34h18m8 0h16l-16-26Z" fill="#ff7839"/></g>
+        </g>
+      </g>
+      <g data-cue="pop 640 410">
+        <rect x="299" y="13" width="148" height="49" rx="24" fill="#fffdf5"/>
+        <rect data-cue="language 1410 500" x="373" y="18" width="68" height="39" rx="20" fill="#a7b8ff"/>
+        <text x="320" y="45">EN</text><text x="387" y="45" lang="zh-Hant">中文</text>
+      </g>
+      <g transform="rotate(-8 355 185)">
+        <g data-cue="stamp 3400 520"><rect x="267" y="169" width="187" height="53" rx="10" fill="#a5df94" stroke-width="3"/><path data-cue="draw 3950 500" pathLength="1" d="m282 194 10 10 16-19" stroke-width="4"/><text x="317" y="204" style="font-size:25px">Reviewed</text></g>
+      </g>
+    </svg>
+    <p>I replaced the consultancy’s old website with a new one, from design to launch. It’s in English, Simplified and Traditional Chinese, and new clients can get in touch through it.</p>
+    <p>Behind it is a CMS where the team manages services, case studies, media and client enquiries without a developer. Sensitive case details go through a review step before they’re published.</p>
+    <p>I built it with Next.js, TypeScript, Payload CMS, PostgreSQL and Tailwind CSS. I also set up staging, production and monitoring, and tested that the backups actually restore.</p>
+  </template>
+  <template id="dshline">
+    <div class="meta">Open source · TypeScript + Rust</div>
+    <svg class="scene" viewBox="0 0 480 244" role="img" aria-label="A terminal keeps earlier output in place while two coding agents work on tests and documentation in parallel.">
+      <rect x="34" y="23" width="420" height="207" rx="13" fill="#1c211f"/>
+      <rect x="29" y="18" width="420" height="207" rx="13" fill="#252d30"/>
+      <path d="M29 56V31q0-13 13-13h394q13 0 13 13v25Z" fill="#fff9e9"/>
+      <circle cx="52" cy="37" r="6" fill="#ff743b"/><circle cx="73" cy="37" r="6" fill="#ffcf41"/><circle cx="94" cy="37" r="6" fill="#97d787"/>
+      <g class="terminal">
+        <text x="193" y="44" fill="#1c211f">dshline</text>
+        <text x="49" y="88" fill="#b7c8ff">✓ Changes saved</text>
+        <text x="49" y="122" fill="#ffce58">›</text><text x="72" y="122" fill="#fff9e9" data-cue="type 240 1530">Check tests and docs</text>
+        <path data-cue="caret 240 1530" d="M331 106v19" stroke="#ffce58" stroke-width="10" stroke-linecap="butt"/>
+        <g data-cue="rise 1890 390">
+          <path d="M55 139v51h23m-23-33h23" stroke="#b7c8ff"/>
+          <text x="90" y="164" fill="#fff9e9">Tests</text><text x="90" y="197" fill="#fff9e9">Docs</text>
+          <path d="M178 157h157m-157 33h157" stroke="#556061" stroke-width="10"/>
+          <path data-cue="wipe 2300 2050" d="M178 157h157" stroke="#ffcf53" stroke-width="10"/>
+          <path data-cue="wipe 2300 1150" d="M178 190h157" stroke="#aabfff" stroke-width="10"/>
+          <text x="356" y="164" fill="#b3ed9b" data-cue="pop 4350 320">Done</text>
+          <text x="356" y="197" fill="#b3ed9b" data-cue="pop 3450 320">Done</text>
+        </g>
+      </g>
+    </svg>
+    <p>dshline is a terminal interface for DeepSeek Harness. It keeps native scrollback, so you can scroll, select and copy as usual while your agents work. It has 10,000+ npm downloads.</p>
+    <p>dshrs is my fullscreen version in Rust, with voice dictation, inline diffs and a live view of subagents.</p>
+    <div class="links"><a href="https://dshline.xyz/">dshline.xyz <svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://github.com/riesbri/dshline">dshline on GitHub <span role="img" class="stars" aria-label="26 stars">★ 26</span> <svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://github.com/riesbri/dshrs">dshrs on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+  </template>
+  <template id="aef">
+    <div class="meta">Python · Private research</div>
+    <svg class="scene" style="--tint:#ffe6d4" viewBox="0 0 480 244" role="img" aria-label="One agent, twelve tasks. All twelve answers were correct, but the agent used the expected tool only four times.">
+      <rect x="31" y="27" width="420" height="200" rx="12" fill="#1c211f"/>
+      <rect x="26" y="22" width="420" height="200" rx="12" fill="#fffdf5"/>
+      <text x="49" y="61" class="headline">One agent, 12 tasks</text>
+      <path d="M50 75h371"/>
+      <text x="49" y="106">Correct answers</text><text x="420" y="106" text-anchor="end" data-cue="pop 1850 350">12 / 12</text>
+      <rect x="50" y="117" width="372" height="22" rx="4" fill="#e9e7da"/>
+      <rect x="50" y="117" width="372" height="22" rx="4" fill="#6580ff" data-cue="score 400 1450"/>
+      <text x="49" y="173">Expected tool used</text><text x="420" y="173" text-anchor="end" data-cue="pop 3170 350">4 / 12</text>
+      <rect x="50" y="184" width="372" height="22" rx="4" fill="#e9e7da"/>
+      <rect x="50" y="184" width="124" height="22" rx="4" fill="#ff8045" data-cue="tools 2400 770"/>
+      <path d="M81 117v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22M81 184v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22m31-22v22"/>
+      <g data-cue="inspect 3490 1310">
+        <path d="m414 58 31 30" stroke-width="14"/><path d="m416 60 29 28" stroke="#ff8045" stroke-width="8"/>
+        <circle cx="394" cy="42" r="29" fill="#fff2bd" stroke-width="4"/><path d="M374 40q1-12 13-16" stroke="white" stroke-width="5"/>
+        <text x="386" y="54" class="headline">?</text>
+      </g>
+    </svg>
+    <p>Leaderboards rank models, but teams ship applications. AEF puts the whole application under test: model, retrieval, prompts and orchestration. It changes one part at a time, so you know what caused a shift in quality.</p>
+    <dl class="findings">
+      <div><dt>28 points</dt><dd>How far a groundedness score moved when only the AI judge changed</dd></div>
+      <div><dt>1B beat 31B</dt><dd>Exact matches on the same extraction task: 30% vs 14%</dd></div>
+      <div><dt>100% vs 33%</dt><dd>An agent’s correct answers vs. its correct tool use</dd></div>
+    </dl>
+    <p>It measures groundedness, retrieval recall, refusals, tool use and resistance to prompt injection. I check the AI judges against human labels with Cohen’s kappa, because judges get it wrong too.</p>
+    <p>Every experiment has a reproducible ID, and the results feed a Grafana dashboard.</p>
+    <p class="walkthrough">The code is private. <a href="mailto:riesbri@gmail.com?subject=AEF%20walkthrough">Ask me for a walkthrough.</a></p>
+  </template>
+  <template id="cartlytics">
+    <div class="meta">Flutter · FastAPI · Private project</div>
+    <svg class="scene" style="--tint:#e7f2db" viewBox="0 0 480 244" role="img" aria-label="AI scans a receipt and applies a 40 cent discount to a €2.40 carton of milk, bringing the price to €2.00. Later, a shopper asks which prices went up. The AI answers that milk is now €2.20, up 20 cents since the last shop, and recommends comparing stores.">
+      <g data-cue="vanish 5200 260"><g transform="rotate(-6 130 120)">
+        <g data-cue="rise 0 470">
+          <path fill="#fffdf5" d="M36 28h186v186l-15-9-16 9-15-9-16 9-16-9-15 9-15-9-16 9-16-9-15 9-16-9-15 9Z"/>
+          <text x="62" y="66" class="headline">Groceries</text><path d="M49 78h158m-158 72h158" stroke-dasharray="5 6"/>
+          <path data-cue="wipe 1730 520" d="M56 100h147m-147 30h147" stroke="#ffdf68" stroke-width="21" stroke-linecap="butt"/>
+          <text x="51" y="107">Milk</text><text x="206" y="107" text-anchor="end">2.40</text>
+          <text x="51" y="137">Discount</text><text x="206" y="137" text-anchor="end">−0.40</text>
+          <path d="M70 163v23m5-23v23m9-23v23m11-23v23m6-23v23m5-23v23m13-23v23m5-23v23m11-23v23m6-23v23m13-23v23m11-23v23m10-23v23m5-23v23" stroke-width="3"/>
+          <path d="M88 163v23m23-23v23m16-23v23m21-23v23m11-23v23m11-23v23" stroke-width="5"/>
+          <path data-cue="scan 530 1250" d="M23 45h211" stroke="#ff5833" stroke-width="5"/>
+        </g>
+      </g>
+      <g data-cue="pop 420 380"><rect x="190" y="8" width="66" height="34" rx="17" fill="#2a49e8"/><path d="M209 16q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9Z" fill="#ffda60" stroke="none"/><text x="221" y="33" fill="white">AI</text></g>
+      <path data-cue="draw 2270 590" pathLength="1" d="M237 132q22-27 53-9m-8-16 8 16-18 4" stroke-width="4"/></g>
+      <rect x="311" y="14" width="133" height="219" rx="22" fill="#1c211f"/>
+      <rect x="306" y="10" width="133" height="219" rx="22" fill="#fffdf5" stroke-width="3"/>
+      <path d="M355 23h35m-39 195h43" stroke-width="5"/>
+      <g data-cue="vanish 5200 260"><g data-cue="pop 2840 480">
+        <path d="M345 68l13-18v-8h32v8l11 18v55h-56Z" fill="#aec6ff"/>
+        <path d="M345 68h34l11-18h-32m21 18v55" fill="#fffdf5"/><path d="M379 68h22v55h-22Z" fill="#6986f9"/>
+        <path d="M362 80q-19 25 0 28 18-3 0-28Z" fill="#fffdf5"/>
+        <text x="373" y="150" text-anchor="middle">Milk</text>
+      </g>
+      <g data-cue="rise 3410 450"><rect x="318" y="159" width="109" height="42" rx="10" fill="#b4e49f"/><text x="373" y="190" class="headline" text-anchor="middle">€2.00</text></g>
+      <g data-cue="pop 4070 430"><circle cx="430" cy="50" r="26" fill="#ffcf4b"/><path data-cue="draw 4350 380" pathLength="1" d="m418 49 9 10 16-19" stroke-width="4"/></g></g>
+      <g data-cue="rise 5450 420">
+        <text x="373" y="66" text-anchor="middle">Milk</text>
+        <path d="M328 84v74h90" stroke-width="3"/>
+        <path data-cue="draw 5950 800" pathLength="1" d="M334 146l23-7 22 2 30-39" stroke="#ff642b" stroke-width="5"/>
+        <g data-cue="pop 6650 380"><circle cx="409" cy="102" r="7" fill="#ffcf4b"/><text x="373" y="196" class="headline" text-anchor="middle">€2.20</text></g>
+      </g>
+      <g data-cue="rise 5550 420"><path d="M38 24h226q14 0 14 14v18q0 14-14 14h-6l5 13-22-13H38q-14 0-14-14V38q0-14 14-14Z" fill="#2849e8"/><text x="41" y="54" fill="white">Which prices went up?</text></g>
+      <g data-cue="rise 6900 420"><path d="M38 104h178q14 0 14 14v18q0 14-14 14H48l-20 12 4-14q-8-3-8-12v-18q0-14 14-14Z" fill="#fffdf5"/><text x="41" y="134">Milk is up €0.20</text></g>
+      <g data-cue="pop 7700 420"><rect x="24" y="180" width="250" height="42" rx="12" fill="#ffda60"/><path d="M45 189q1 11 11 12-10 1-11 12-1-11-11-12 10-1 11-12Z" fill="#ff642b" stroke-width="2"/><text x="66" y="208">Tip: compare stores</text></g>
+    </svg>
+    <p>Take a photo of a receipt and a vision model reads the store and every product, price and category. It works across languages and layouts, with no template for each supermarket.</p>
+    <p>Then ask “Which items went up in price?” The AI answers from your own purchases and gives you a recommendation. It also suggests what to buy next, with the price you last paid.</p>
+    <p>It runs on Gemini, Claude, OpenAI or a local model, and the app is in English, Spanish and Chinese.</p>
+    <p class="walkthrough">The app is private. <a href="mailto:riesbri@gmail.com?subject=Cartlytics%20walkthrough">Ask me for a demo walkthrough.</a></p>
+  </template>
+</body>
+</html>
